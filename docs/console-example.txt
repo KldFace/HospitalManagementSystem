@@ -1,0 +1,201 @@
+=== Polymorphism demonstration ===
+Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+Patient #2 | Name: Daniyar Bekov | Age: 35 | Diagnosis: Migraine | Balance: 3000.00
+Patient #3 | Name: Sara Karimova | Age: 42 | Diagnosis: Routine check-up | Balance: 1500.00
+Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: General Practice | Salary: 480000.00
+Doctor #5 | Name: Aigerim Nurlanova | Age: 38 | Specialization: Neurology | Salary: 520000.00
+Doctor #6 | Name: Timur Saparov | Age: 45 | Specialization: Internal Medicine | Salary: 500000.00
+
+=== Shared reference demonstration: before ===
+Appointment | Date: 2027-01-12 | Time: 09:00 | Room: 101
+  Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+  Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: General Practice | Salary: 480000.00
+=== Shared reference demonstration: after ===
+Appointment | Date: 2027-01-12 | Time: 09:00 | Room: 101
+  Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+  Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: Family Medicine | Salary: 480000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: === Patients ===
+Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+Patient #2 | Name: Daniyar Bekov | Age: 35 | Diagnosis: Migraine | Balance: 3000.00
+Patient #3 | Name: Sara Karimova | Age: 42 | Diagnosis: Routine check-up | Balance: 1500.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: === Doctors ===
+Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: Family Medicine | Salary: 480000.00
+Doctor #5 | Name: Aigerim Nurlanova | Age: 38 | Specialization: Neurology | Salary: 520000.00
+Doctor #6 | Name: Timur Saparov | Age: 45 | Specialization: Internal Medicine | Salary: 500000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Department: Primary Care
+  Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: Family Medicine | Salary: 480000.00
+  Doctor #6 | Name: Timur Saparov | Age: 45 | Specialization: Internal Medicine | Salary: 500000.00
+Department: Neurology
+  Doctor #5 | Name: Aigerim Nurlanova | Age: 38 | Specialization: Neurology | Salary: 520000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Appointment | Date: 2027-01-12 | Time: 09:00 | Room: 101
+  Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+  Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: Family Medicine | Salary: 480000.00
+Appointment | Date: 2027-01-12 | Time: 10:30 | Room: 202
+  Patient #2 | Name: Daniyar Bekov | Age: 35 | Diagnosis: Migraine | Balance: 3000.00
+  Doctor #5 | Name: Aigerim Nurlanova | Age: 38 | Specialization: Neurology | Salary: 520000.00
+Appointment | Date: 2027-01-13 | Time: 14:00 | Room: 103
+  Patient #3 | Name: Sara Karimova | Age: 42 | Diagnosis: Routine check-up | Balance: 1500.00
+  Doctor #6 | Name: Timur Saparov | Age: 45 | Specialization: Internal Medicine | Salary: 500000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 5000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Enter amount: Charge added successfully.
+Current balance: 7000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Enter amount: Payment completed successfully.
+Current balance: 4000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Enter amount: Error: amount rejected. Balance unchanged.
+Current balance: 4000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Enter new specialization: Specialization updated successfully.
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Appointment | Date: 2027-01-12 | Time: 09:00 | Room: 101
+  Patient #1 | Name: Amina Sadykova | Age: 27 | Diagnosis: Seasonal allergy | Balance: 4000.00
+  Doctor #4 | Name: Alikhan Omarov | Age: 40 | Specialization: Cardiology | Salary: 480000.00
+Appointment | Date: 2027-01-12 | Time: 10:30 | Room: 202
+  Patient #2 | Name: Daniyar Bekov | Age: 35 | Diagnosis: Migraine | Balance: 3000.00
+  Doctor #5 | Name: Aigerim Nurlanova | Age: 38 | Specialization: Neurology | Salary: 520000.00
+Appointment | Date: 2027-01-13 | Time: 14:00 | Room: 103
+  Patient #3 | Name: Sara Karimova | Age: 42 | Diagnosis: Routine check-up | Balance: 1500.00
+  Doctor #6 | Name: Timur Saparov | Age: 45 | Specialization: Internal Medicine | Salary: 500000.00
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Enter person ID: Error: person not found.
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Error: enter a whole number.
+
+=== Hospital Management System ===
+1. Display all patients
+2. Display all doctors
+3. Display departments and their doctors
+4. Display appointments and details
+5. Find a person by ID
+6. Add a patient charge
+7. Pay a patient bill
+8. Update a doctor's specialization
+0. Exit
+Select option: Goodbye!

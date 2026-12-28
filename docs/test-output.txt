@@ -1,0 +1,28 @@
+PASS: Menu and polymorphism display all sample objects
+PASS: Menu displays departments and appointments with linked objects
+PASS: Menu processes charge and payment
+PASS: Menu rejects excessive and invalid payments/charges
+PASS: Menu rejects wrong object type and blank specialization
+PASS: Menu updates doctor; appointment shows new specialization
+PASS: Menu handles unknown ID and invalid input without crashing
+PASS: Menu exits normally
+PASS: Unique IDs across both subclasses and constructors
+PASS: Invalid constructor values use safe defaults
+PASS: No-argument constructors use defaults
+PASS: Invalid setters preserve existing values
+PASS: Valid setters accept age boundaries and zero salary
+PASS: Charge 2000 to 5000 -> 7000
+PASS: Pay 3000 from 7000 -> 4000
+PASS: Reject payment of 5000 from 4000
+PASS: Reject zero, negative and nonfinite amounts
+PASS: Reject overflow without changing balance
+PASS: Full payment is permitted
+PASS: Aggregation protects the array and retains original doctor
+PASS: Association retains existing patient and doctor
+PASS: Composition stores date, time and room
+PASS: Separate appointments own separate details
+PASS: Doctor update is visible through an existing appointment and department
+PASS: Blank appointment details are rejected
+PASS: Object.toString is overridden through Person references
+
+All 26 tests passed.
